@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>6원소 6인방 랜덤 디펜스 v0.8.1 (테스트판)</title>
+<title>6원소 6인방 랜덤 디펜스 v0.8.2 (테스트판)</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
 html,body{height:100%;background:#12141c;color:#e8ebf3;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;overflow:hidden}
@@ -160,6 +160,42 @@ body:has(#warn.on) #toast{top:64%}
 #rCode b{display:block;font-size:26px;letter-spacing:.16em;color:#ffd54f}#rLink{display:block;font-size:12px;color:#b6bdd0;word-break:break-all;user-select:all;-webkit-user-select:all;margin:2px 0 6px}
 #jcIn{text-transform:uppercase;letter-spacing:.1em}
 [hidden]{display:none!important}
+/* v0.8.2 조합표 · 영웅 · 별조각 상점 */
+.sheet{display:flex;flex-direction:column;max-width:420px;width:min(100% - 20px,420px);max-height:min(94vh,800px);max-height:min(94dvh,800px);padding:14px 0 0;overflow:hidden;background:#101625;text-align:left}
+.sheet h1{font-size:21px;margin:0 14px 10px}
+.sheet .tabs{display:flex;gap:6px;margin:0 14px 10px}
+.tabs button{flex:1;min-width:0;min-height:44px;padding:0 4px;background:#1c263a;border:1.5px solid #3c4a66;border-radius:10px;color:#bfcade;font-size:15px;font-weight:800;cursor:pointer}
+.tabs button[aria-selected=true]{background:#33456d;border-color:#a9c4ff;color:#fff}
+.tabs button:focus-visible{outline:3px solid #ffcb68}
+.sheet .body{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding:0 14px 10px;-webkit-overflow-scrolling:touch}
+.sheet .foot{padding:10px 14px max(12px,env(safe-area-inset-bottom));border-top:1px solid #2b3750}
+.sheet .foot .btn{width:100%;min-height:48px;font-size:17px;background:#ffcb68;border-color:#ffcb68;color:#1a1300}
+.rule{background:#1c263a;border:1px solid #3c4a66;border-radius:11px;padding:9px 12px;margin-bottom:8px;color:#dfe6f5;font-size:14px;line-height:1.45}
+.rule b{display:block;color:#fff;font-size:16px}.rule.h{background:#33264a;border-color:#dfacff}.rule.h b{color:#dfacff}.rule.ok{background:#1d3532;border-color:#91e5d1}.rule.ok b{color:#91e5d1}
+.rec{display:grid;grid-template-columns:minmax(0,1fr) 14px minmax(0,1fr) 26px minmax(0,1.5fr);align-items:center;gap:2px;background:#1c263a;border:1px solid #3c4a66;border-radius:11px;padding:6px 8px;margin-bottom:7px}
+.rec.my{border-color:#ff8be3}.rec.h{border-color:#dfacff}
+.rec .op{text-align:center;font-size:18px;font-weight:900;color:#bfcade}.rec .ar{text-align:center;font-size:22px;font-weight:900;color:#ffcb68}
+.el1{display:flex;flex-direction:column;align-items:center;gap:1px;min-width:0;color:#f5f6ff;font-size:15px;font-weight:800;text-align:center}
+.el1 img{width:44px;height:44px;object-fit:contain}.el1 .chip{font-size:17px;line-height:36px;min-width:38px;margin:4px 0}
+.el1 small{font-size:13px;font-weight:700;color:#91e5d1}.my .el1 small{color:#ffa8ea}
+.bdg{display:inline-block;background:#dfacff;color:#22103a;border-radius:6px;padding:1px 7px;font-size:12px;line-height:17px;font-weight:900}
+.el1.q{color:#dfacff}.el1.q i{font-style:normal;display:flex;align-items:center;justify-content:center;width:42px;height:38px;border-radius:9px;border:1.5px solid #dfacff;background:#33264a;font-size:22px}
+.el1.nm i{border-color:#9cc0ff;background:#22304d;color:#9cc0ff}.el1.nm{color:#bcd3ff}
+.res{border-radius:10px;padding:8px 4px;text-align:center;font-size:15px;font-weight:900;line-height:1.3}.res small{display:block;font-size:13px;font-weight:600;color:#dfe6f5}
+.res.y{background:#1d3532;color:#91e5d1;border:1px solid #91e5d1}.res.n{background:#40262f;color:#ffb3bd;border:1px solid #ffb3bd}
+.skl{display:flex;gap:10px;align-items:center;background:#1c263a;border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:14px;color:#dfe6f5;line-height:1.4}.skl b{display:block;color:#fff;font-size:15px}.skl img{width:38px;height:38px;flex:none}
+#shopOv .body{text-align:left}#shopOv .note{font-size:12px!important}
+.wal{display:flex;align-items:center;justify-content:space-between;background:#1c263a;border:1px solid #3c4a66;border-radius:11px;padding:10px 14px;font-size:15px;color:#bfcade;font-weight:700}.wal b{font-size:22px;color:#ffcb68}
+#shopOv h2.sec{font-size:15px;color:#f5f6ff;margin:14px 0 6px}
+.shopc .two{flex:none;display:flex;flex-direction:column;gap:6px}
+.looks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.look{background:#1c263a;border:1px dashed #50607f;border-radius:11px;padding:8px 4px;text-align:center;font-size:13px;font-weight:800;color:#f5f6ff}
+.look img,.look i{display:block;width:42px;height:42px;margin:0 auto 2px;object-fit:contain}.look img{filter:grayscale(.75);opacity:.75}.look i{font-style:normal;font-size:28px;line-height:42px}
+.look small{display:block;font-size:12px;font-weight:600;color:#bfcade}
+#rrBtn:disabled{opacity:.55}#rrBtn{white-space:nowrap;font-size:12px}
+#toast{width:max-content;max-width:94vw;text-align:center;word-break:keep-all;font-size:clamp(17px,5.4vw,22px)}
+.sheet,.sheet p{word-break:keep-all}
+@media (prefers-reduced-motion:reduce){#cutin.go .band{animation:cutR .9s linear}@keyframes cutR{0%,85%{opacity:.95;transform:skewX(-12deg)}100%{opacity:0;transform:skewX(-12deg)}}}
 </style>
 </head>
 <body>
@@ -257,17 +293,19 @@ body:has(#warn.on) #toast{top:64%}
   <div class="setrow"><span>재설치 흉내 (테스트용)<br><small class="note">이 기기의 구매 표시만 지워</small></span><button class="btn" id="wipeBtn">지우기</button></div>
   <div class="row" style="margin-top:12px"><button class="btn" id="quitBtn">로비로 나가기</button><button class="btn" id="setClose">닫기</button></div>
 </div></div>
-<div class="ov hide" id="comboOv"><div class="card"><h1>조합표</h1><p>유닛을 누르고 다른 유닛을 누르면 합체해. 둘 다 같은 레벨이어야 해.</p><table id="comboTable"></table><button class="btn" id="comboClose">닫기</button></div></div>
+<div class="ov hide" id="comboOv" style="z-index:12"><div class="card sheet" role="dialog" aria-modal="true" aria-label="조합표"><h1>조합표</h1>
+  <div class="tabs" role="tablist" id="cbTabs"><button role="tab" data-t="n">일반 조합</button><button role="tab" data-t="h">영웅 조합</button><button role="tab" data-t="s">스킬</button></div>
+  <div class="body" id="cbBody" role="tabpanel"></div><div class="foot"><button class="btn" id="comboClose">닫기</button></div></div></div>
 <div class="ov hide" id="probOv" style="z-index:12"><div class="card"><h1>아이템 확률표</h1><p>2웨이브부터 웨이브마다 1개씩 나와. 몹이 많이 쌓인 사람일수록 센 아이템이 잘 나와.</p><table class="prob" id="probTable"></table><p class="note" id="probNote"></p><button class="btn" id="probClose">닫기</button></div></div>
 <div class="ov hide" id="pwOv" style="z-index:12"><div class="card"><h1>비번 입력</h1><p class="note">연습용 방 비번은 전부 0000이야.</p><div class="f"><input type="text" id="pwIn" inputmode="numeric" maxlength="4" aria-label="비번" autocomplete="off"></div><div class="err" id="pwErr"></div><div class="row"><button class="btn" id="pwNo">취소</button><button class="btn go" id="pwOk">들어가기</button></div></div></div>
 <div class="ov hide" id="repOv" style="z-index:12"><div class="card"><h1>방 신고</h1><p id="repName"></p><div class="modes" id="repWhy"></div><button class="btn" id="repNo">취소</button></div></div>
 <div class="ov hide" id="pick" style="background:none;pointer-events:none;align-items:flex-end;padding-bottom:130px"><div class="card" style="pointer-events:auto;padding:10px"><p style="margin-bottom:6px">어떤 원소로 바꿀까?</p><div class="seg" id="pickSeg"></div></div></div>
 <div class="ov hide" id="endOv"><div class="card"><h1 id="endTitle">게임 종료</h1><p id="endDesc"></p><div id="rwBox"><span id="rwTxt"></span><button class="btn" id="rwBtn"></button></div><div class="modes"><button class="btn go" id="againBtn">한 판 더</button><button class="btn" id="lobbyBtn">로비로</button></div></div></div>
 
-<div class="ov hide" id="shopOv" style="z-index:11"><div class="card"><h1>상점</h1>
-  <p class="note">화면 테스트용이야. 실제 결제도 광고도 없어. 뽑기 상품은 팔지 않아.</p>
-  <p class="shard" id="shopShard" style="margin:0"></p><div id="shopList"></div>
-  <button class="btn" id="shopClose" style="width:100%;min-height:44px;margin-top:8px">닫기</button></div></div>
+<div class="ov hide" id="shopOv" style="z-index:11"><div class="card sheet" role="dialog" aria-modal="true" aria-label="별조각 상점"><h1>별조각 상점</h1>
+  <div class="body"><div class="wal"><span>내 별조각</span><b id="shopShard"></b></div><div id="shopList"></div>
+  <p class="note" style="margin:10px 0 0">화면 테스트용이야. 실제 결제도 광고도 없어. 뽑기 상품은 팔지 않아.</p></div>
+  <div class="foot"><button class="btn" id="shopClose">닫기</button></div></div></div>
 <div class="ov hide" id="buyOv" style="z-index:13"><div class="card"><h1 id="buyT"></h1><p id="buyD"></p><p class="note">테스트 구매라 돈은 안 나가.</p><div class="row"><button class="btn" id="buyNo">취소</button><button class="btn go" id="buyOk">테스트 구매</button></div></div></div>
 <div class="ov hide" id="adOv" style="z-index:14;background:#000e"><div class="card"><h1>광고 자리 (테스트)</h1><p id="adWhat"></p><div id="adN"></div><button class="btn" id="adX">그만 보기 (보상 없음)</button></div></div>
 
@@ -289,6 +327,8 @@ const T = {
 };
 const BASIC=['fire','water','earth','wind','light','dark'];
 const COMBO={'earth+fire':'lava','water+wind':'ice','fire+wind':'bolt','earth+water':'swamp','dark+light':'eclipse'};
+// 영웅 원소: 뽑기 1번마다 HERO.p 확률. 기본 6원소의 영웅판이고, 영웅은 영웅끼리만 합쳐진다. 밸런스는 이 줄만 고치면 됨
+const HERO={p:.008,dmg:8,c:'#dfacff'};
 const SKILL={
   fire:'화염 연타', water:'빙결', earth:'대지 강타', wind:'돌풍 전송', light:'축복', dark:'저주'
 };
@@ -296,8 +336,8 @@ const COLS=6, ROWS=5, NSLOT=COLS*ROWS, LIMIT=60, DRAW=30, WAVE_T=20, MAXLV=5;
 const BW=300, PER=1000;
 const TEAMC=['#3d5afe','#ff5252','#43a047','#ffb300','#ab47bc','#26c6da'];
 
-function stats(type,lv){
-  const b=T[type], m=Math.pow(2.2,lv-1);
+function stats(type,lv,h){
+  const b=T[type], m=Math.pow(2.2,lv-1)*(h?HERO.dmg:1);
   return {dmg:b.dmg*m, rate:b.rate*(1+.1*(lv-1)), rng:b.rng+4*(lv-1), splash:b.splash||0,
     burn:b.burn||0, slow:b.slow||0, stun:b.stun||0, chain:b.chain||0, curse:b.curse||0, gold:b.gold||0};
 }
@@ -318,6 +358,9 @@ const STORE=load('elem6_store_mock',{own:[]}); // 구글 플레이 계정에 남
 if(!Array.isArray(ME.own)) ME.own=[]; if(!Array.isArray(STORE.own)) STORE.own=[];
 for(const k of ['shard','reroll','ad2','adR']) ME[k]=Math.max(0,Math.floor(+ME[k]||0));
 const saveMe=()=>keep('elem6_me',ME);
+const PRICE={reroll:60}; // 별조각 가격. 한 판에 보통 30~70개 벌림
+// 외형 수집 칸: 그림이 나오면 여기에 채운다. 능력치 항목은 절대 넣지 않는다
+const LOOKS=[...['fire','water','earth','wind','light','dark'].map(k=>({id:'skin_'+k,el:k,n:T[k].n+' 스킨'})),{id:'fx_hit',i:'✨',n:'타격 이펙트'},{id:'fx_merge',i:'🌀',n:'합체 이펙트'},{id:'fx_skill',i:'🌠',n:'스킬 이펙트'}];
 const CAP={ad2:5,adR:3,hold:3}; // 하루 2배 5번, 리롤권 3번, 리롤권 최대 보유 3장
 const THEMES={base:{n:'기본 성소'},moon:{n:'달밤',c:'#3f6fd8',shard:300},ember:{n:'노을',c:'#d8632f',iap:1},bloom:{n:'벚꽃',c:'#d8629a',iap:1}};
 if(!THEMES[ME.theme]||(ME.theme!=='base'&&!ME.own.includes('theme_'+ME.theme))) ME.theme='base';
@@ -526,6 +569,9 @@ const AU=(()=>{
       if(el==='light'){ [72,76,79,84,88].forEach((m,i)=>bell(S,t+i*.06,m,.055,.9,.5)); for(const m of [60,64,67]) vo(S,{type:'sawtooth',f:mtof(m),lp:2500,a:.1,d:.7,g:.022,rv:.4}); }
       if(el==='dark'){ for(const dt of [-15,15]) vo(S,{type:'sawtooth',f:110,f2:55,ft:.8,det:dt,lp:900,lp2:200,lpt:.8,a:.15,d:.7,g:.09}); nz(S,{lp:600,a:.3,d:.5,g:.08}); vo(S,{f:49,d:1,g:.15}); }
     },
+    hero(){ if(!ok('hero',.3,1,1.2,1)) return; const t=now(); // 짧은 팡파르
+      vo(A.S,{f:110,f2:45,ft:.2,d:.35,g:.3}); [67,71,74,79,83].forEach((m,i)=>bell(A.S,t+i*.06,m+12,.055,.8,.5));
+      for(const m of [55,62,67,71]) vo(A.S,{t:t+.05,type:'sawtooth',f:mtof(m),lp:600,lp2:3600,lpt:.25,a:.04,d:.7,g:.03,rv:.5}); nz(A.S,{t:t+.1,hp:6000,d:.4,g:.035,rv:.4}); },
     boss(){ if(!ok('boss',.5,1,1.5,1)) return; const t=now();
       for(const m of [33,40,45]) for(const dt of [-8,8]) vo(A.S,{type:'sawtooth',f:mtof(m),det:dt,lp:300,lp2:1300,lpt:.45,a:.15,d:1,g:.05,rv:.3});
       kick(A.S,t,.4); kick(A.S,t+.45,.35); },
@@ -647,19 +693,20 @@ function startGame(o){
 function emptySlot(b){const e=[];b.slots.forEach((u,i)=>{if(!u)e.push(i)});return e;}
 function draw(b,free){
   if(!b.alive||(!free&&b.gold<DRAW)) return false; const e=emptySlot(b); if(!e.length) return false;
-  if(!free) b.gold-=DRAW; const i=rnd(e), ty=rnd(BASIC); b.slots[i]={type:ty,lv:1,cd:Math.random(),id:uid++,pop:1};
-  emit(b,'draw',{i,type:ty}); return true;
+  if(!free) b.gold-=DRAW; const i=rnd(e), ty=rnd(BASIC); b.slots[i]={type:ty,lv:1,cd:Math.random(),id:uid++,pop:1}; if(!G.opts.noHero&&Math.random()<HERO.p) b.slots[i].h=1;
+  emit(b,'draw',{i,type:ty,h:b.slots[i].h}); return true;
 }
 function mergeResult(a,c){
-  if(a.lv!==c.lv) return null;
+  if(!a.h!==!c.h||a.lv!==c.lv) return null; // 영웅과 일반은 절대 안 섞임
+  if(a.h){ const q=COMBO[[a.type,c.type].sort().join('+')]; return q?{type:q,lv:a.lv,h:1}:a.lv<MAXLV?{type:c.type,lv:a.lv+1,h:1}:null; } // 영웅끼리는 원소가 달라도 됨: 조합식이 있으면 조합, 없으면 나중에 누른 영웅이 레벨 +1
   if(a.type===c.type) return a.lv<MAXLV?{type:a.type,lv:a.lv+1}:null;
   const r=COMBO[[a.type,c.type].sort().join('+')]; return r?{type:r,lv:a.lv}:null;
 }
 function merge(b,i,j){
   const a=b.slots[i],c=b.slots[j]; if(!a||!c||i===j) return false;
   const r=mergeResult(a,c); if(!r) return false;
-  b.slots[i]=null; b.slots[j]={type:r.type,lv:r.lv,cd:.3,id:uid++,pop:1};
-  emit(b,'merge',{i:j,from:i,type:r.type,lv:r.lv,up:a.type===c.type});
+  b.slots[i]=null; b.slots[j]={type:r.type,lv:r.lv,cd:.3,id:uid++,pop:1}; if(r.h) b.slots[j].h=1;
+  const up=r.lv>a.lv; emit(b,'merge',{i:j,from:i,type:r.type,lv:r.lv,up,h:r.h});
   if(T[r.type].myth){ send(b,'bomb',1); send(b,'mob',4); }
   return true;
 }
@@ -703,7 +750,7 @@ function damage(b,e,amt,src,dl,skill){
   }
 }
 function unitAttack(b,i,u,dt){
-  const st=stats(u.type,u.lv), pk=b.perk; st.dmg*=pk.dmg; st.rng+=pk.rng;
+  const st=stats(u.type,u.lv,u.h), pk=b.perk; st.dmg*=pk.dmg; st.rng+=pk.rng;
   let spd=pk.rate; if(b.buf.spd>G.t)spd*=2; if(b.buf.slowAtk>G.t)spd*=.6;
   u.cd-=dt*spd; if(u.cd>0) return;
   const [ux,uy]=slotXY(i); let best=null,bd=1e9;
@@ -733,7 +780,7 @@ const FIRE_HIT=i=>.1+(i%6)*.08;
 function useSkill(b){
   if(!b.alive||b.gauge<30||b.frozenU>G.t) return false; b.gauge=0;
   const el=skillElem(b), t=G.t, list=b.enemies.filter(e=>!e.dead);
-  let avg=0,n=0; for(const u of b.slots) if(u){avg+=stats(u.type,u.lv).dmg;n++;} avg=n?avg/n:10;
+  let avg=0,n=0; for(const u of b.slots) if(u){avg+=stats(u.type,u.lv,u.h).dmg;n++;} avg=n?avg/n:10;
   let tg=null; if(el==='dark') tg=pickTarget(b);
   emit(b,'skill',{el,list,tg});
   if(el==='fire') list.forEach((e,i)=>{damage(b,e,avg*5,'fire',FIRE_HIT(i),1); e.burnU=t+3; e.burnD=Math.max(e.burnD,avg);});
@@ -766,7 +813,7 @@ function useItem(b,slot,arg){ // true=사용됨. 못 쓰는 상황이면 아이�
   if(k==='freeze'&&!send(b,'freeze',1)) return no('노릴 상대가 없어');
   if(k==='gold') b.gold+=60;
   if(k==='draw'&&!draw(b,true)) return no('빈칸이 없어');
-  if(k==='swap'){ const u=b.slots[arg&&arg.i]; if(!u||!BASIC.includes(u.type)||!BASIC.includes(arg.el)||arg.el===u.type) return no('바꿀 기본 유닛을 먼저 눌러줘'); u.type=arg.el; u.pop=1; }
+  if(k==='swap'){ const u=b.slots[arg&&arg.i]; if(u&&u.h) return no('영웅은 원소를 못 바꿔'); if(!u||!BASIC.includes(u.type)||!BASIC.includes(arg.el)||arg.el===u.type) return no('바꿀 기본 유닛을 먼저 눌러줘'); u.type=arg.el; u.pop=1; }
   let gone=[];
   if(k==='clean'){ gone=b.enemies.filter(e=>!e.dead&&(e.kind==='n'||e.kind==='mob')).sort((x,y)=>y.hp-x.hp).slice(0,8); if(!gone.length) return no('치울 잡몹이 없어'); for(const e of gone) e.dead=true; b.enemies=b.enemies.filter(e=>!e.dead); }
   b.items.splice(slot,1); b.used++; emit(b,'use',{k,gone,i:arg&&arg.i}); return true;
@@ -774,7 +821,7 @@ function useItem(b,slot,arg){ // true=사용됨. 못 쓰는 상황이면 아이�
 function aiItem(b){
   for(let s=0;s<b.items.length;s++){ const k=b.items[s];
     if(k==='clean'&&weight(b)<15) continue; if(k==='shield'&&b.shield||k==='reflect'&&b.reflect||k==='draw'&&!emptySlot(b).length) continue;
-    if(k==='swap'){ const c=b.slots.map((u,i)=>({u,i})).filter(o=>o.u&&BASIC.includes(o.u.type)); let a=null;
+    if(k==='swap'){ const c=b.slots.map((u,i)=>({u,i})).filter(o=>o.u&&!o.u.h&&BASIC.includes(o.u.type)); let a=null;
       for(const o of c){ const m=c.find(q=>q.i!==o.i&&q.u.lv===o.u.lv&&q.u.type!==o.u.type); if(m){a={i:o.i,el:m.u.type};break;} }
       if(a&&useItem(b,s,a)) return true; continue; }
     if(useItem(b,s)) return true; }
@@ -939,12 +986,13 @@ function placeTalk(ty,nick,txt){ const e=$('talk'),q=talkSpot(),im=$('talkI'),sr
   const W=e.offsetWidth; e.style.left=Math.round(Math.max(4,Math.min(innerWidth-W-4,q.x!=null?q.x:q.cx?q.cx-W/2:q.right-W)))+'px'; e.classList.add('on'); return true; }
 const VIEW={on(b,k,d){ const h=VIEW[k]; if(h) h(b,d,b&&b.isPlayer); },
   start(){ $('cards').hidden=true; $('warn').className=''; $('vig').className=''; V.bossU=0; DG.arm=true; DG.wait=false; V.st=-1; setStage(0,G.opts.noStage?0:1); V.P.length=0;V.fly.length=0;V.melt.length=0; talkReset(); onStart(); },
-  draw(b,d,me){ if(!me)return; say(d.type,'summon'); AU.sfx('draw',d.type); const [x,y]=slotXY(d.i),c=T[d.type].c; add(b,{k:'ring',x,y,c,r:18}); burst(x,y,7,{c:[c,'#fff'],up:20,v:45}); },
+  draw(b,d,me){ if(d.h){ if(!me){ miniFlash(b.id,d.type); return; } const [x,y]=slotXY(d.i); AU.sfx('hero'); cutin(d.type,'영웅 「'+T[d.type].n+'」 발견!',HERO.c); flash(b,HERO.c,.16); add(b,{k:'ring',x,y,c:HERO.c,r:34,d:.9}); add(b,{k:'ring',x,y,c:'#ffcb68',r:24,d:.7,dl:.12}); burst(x,y,22,{c:[HERO.c,'#ffcb68','#fff'],up:40,v:80,l:.7}); return; }
+    if(!me)return; say(d.type,'summon'); AU.sfx('draw',d.type); const [x,y]=slotXY(d.i),c=T[d.type].c; add(b,{k:'ring',x,y,c,r:18}); burst(x,y,7,{c:[c,'#fff'],up:20,v:45}); },
   merge(b,d,me){ const t=T[d.type],[x,y]=slotXY(d.i); if(me) say(d.type,t.combo||t.myth?(d.up?'merge':'summon'):'merge',t.myth?'myth':'merge');
-    if(t.myth){ b.fx=b.fx.filter(f=>f.k!=='myth'); add(b,{k:'myth',x,y,d:1.2}); if(me){ AU.sfx('myth'); cutin(d.type,'신화 「일식」 탄생!'); hitstop(180,1); kickShake(b,.5);} else miniFlash(b.id,'eclipse'); return; }
+    if(t.myth){ b.fx=b.fx.filter(f=>f.k!=='myth'); add(b,{k:'myth',x,y,d:1.2}); if(me){ AU.sfx('myth'); cutin(d.type,(d.h?'영웅 ':'')+'신화 「일식」 탄생!'); hitstop(180,1); kickShake(b,.5);} else miniFlash(b.id,'eclipse'); return; }
     if(!me) return;
-    if(t.combo){ AU.sfx('combo'); toast(t.n+' 조합!'); const k=Object.keys(COMBO).find(q=>COMBO[q]===d.type).split('+'); add(b,{k:'swirl',x,y,c1:T[k[0]].c,c2:T[k[1]].c,d:.6}); burst(x,y,18,{c:[T[k[0]].c,T[k[1]].c,'#fff'],v:80}); hitstop(40,1); kickShake(b,.12); }
-    else { AU.sfx('levelup',d.lv); const [fx,fy]=slotXY(d.from); add(b,{k:'suck',x:fx,y:fy,x2:x,y2:y,c:t.c,d:.2}); add(b,{k:'ring',x,y,c:t.c,r:18+d.lv*4,dl:.12}); burst(x,y,5+d.lv*3,{c:[t.c,'#fff'],up:30,v:50}); if(d.lv>=4) hitstop(30,1); } },
+    if(t.combo&&!(d.h&&d.up)){ AU.sfx('combo'); toast((d.h?'영웅 ':'')+t.n+' 조합!'); const k=Object.keys(COMBO).find(q=>COMBO[q]===d.type).split('+'); add(b,{k:'swirl',x,y,c1:T[k[0]].c,c2:T[k[1]].c,d:.6}); burst(x,y,18,{c:[T[k[0]].c,T[k[1]].c,'#fff'],v:80}); hitstop(40,1); kickShake(b,.12); }
+    else { AU.sfx('levelup',d.lv); if(d.h) toast('영웅 '+t.n+' Lv'+d.lv+'!'); const [fx,fy]=slotXY(d.from); add(b,{k:'suck',x:fx,y:fy,x2:x,y2:y,c:t.c,d:.2}); add(b,{k:'ring',x,y,c:t.c,r:18+d.lv*4,dl:.12}); burst(x,y,5+d.lv*3,{c:[t.c,'#fff'],up:30,v:50}); if(d.lv>=4) hitstop(30,1); } },
   send(b,d,me){ if(me) AU.sfx(d.kind==='freeze'?'freeze':'send',d.kind); },
   combo15(b,d,me){ if(me) toast(d.n+' 콤보! 방해 몹 전송'); },
   num(b,d){ const at=-(d.dl||0); let n=0; // 가까운 곳에 거의 동시에 뜬 같은 원소 숫자는 합쳐서 하나로, 동시에 최대 10개
@@ -1150,6 +1198,7 @@ const LAYERS=[
  function slots(ctx,b,full){ for(let i=0;i<NSLOT;i++){ const [x,y]=slotXY(i); ctx.fillStyle=full&&b.sel===i?'#5a6791':full&&BGC.board?'rgba(38,44,61,.62)':'#262c3d'; rr(ctx,x-CW/2+2,y-CH/2+2,CW-4,CH-4,5);ctx.fill();
    const u=b.slots[i]; if(full&&u&&b.sel>=0&&b.sel!==i&&b.slots[b.sel]&&mergeResult(b.slots[b.sel],u)){ctx.strokeStyle='#ffd54f';ctx.lineWidth=2.5;ctx.stroke();} } },
  function aura(ctx,b,full){ if(!full) return; for(let i=0;i<NSLOT;i++){ const u=b.slots[i]; if(!u) continue; const [x,y0]=slotXY(i),y=y0+12,t=T[u.type];
+   if(u.h){ ctx.globalAlpha=.75+.2*Math.sin(V.t*4); gl(ctx,'#b45cff',x,y-10,23); ctx.globalAlpha=1; rr(ctx,x-CW/2+2,y0-CH/2+2,CW-4,CH-4,5); ctx.strokeStyle=HERO.c; ctx.lineWidth=2; ctx.stroke(); }
    if(t.myth){ ctx.globalAlpha=.8+.2*Math.sin(V.t*5);gl(ctx,'#ff4dd2',x,y-6,22);ctx.globalAlpha=1;ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(x,y,13,5,0,0,PI2);ctx.stroke(); }
    else if(t.combo){ const k=Object.keys(COMBO).find(q=>COMBO[q]===u.type).split('+'),a=V.t*3; ctx.lineWidth=2.6; for(let j=0;j<2;j++){ctx.strokeStyle=T[k[j]].c;ctx.beginPath();ctx.ellipse(x,y,13,5,0,a+j*Math.PI,a+j*Math.PI+2.5);ctx.stroke();} }
    else { ctx.fillStyle='#0006';ctx.beginPath();ctx.ellipse(x,y,10,3.5,0,0,PI2);ctx.fill(); } } },
@@ -1159,6 +1208,8 @@ const LAYERS=[
      if(im&&!(mini&&cell<15)){ if(mini) ctx.drawImage(im,-19,-32,38,38); else{ const bob=Math.sin(V.t*3+i)*.6; ctx.drawImage(im,-SPR*sk.anchor[0],-SPR*sk.anchor[1]+bob,SPR,SPR); } }
      else { ctx.translate(0,-CH/2+6);ctx.fillStyle=t.c;rr(ctx,-CW/2+4,-CH/2+4,CW-8,CH-10,6);ctx.fill();if(t.myth||t.combo){ctx.strokeStyle=t.myth?'#fff':'#0008';ctx.lineWidth=2;ctx.stroke();} if(full){ctx.fillStyle='#111';ctx.font='bold 15px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(t.g,0,-2);} else mark(ctx,u.type); }
      ctx.restore();
+     if(u.h){ if(full){ rr(ctx,x-11,y-CH/2-1,22,10,3); ctx.fillStyle=HERO.c; ctx.fill(); ctx.fillStyle='#22103a'; ctx.font='900 8.5px sans-serif'; ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.fillText('영웅',x,y-CH/2+4.5); }
+       else { ctx.strokeStyle=HERO.c; ctx.lineWidth=3; rr(ctx,x-CW/2+2,y-CH/2+2,CW-4,CH-4,5); ctx.stroke(); } }
      if(full){ for(let k=0;k<u.lv;k++){disc(ctx,'#0009',x+(k-(u.lv-1)/2)*5,y+15.5,2.5);disc(ctx,u.lv===MAXLV?'#ffd54f':'#fff',x+(k-(u.lv-1)/2)*5,y+15.5,1.7);} if(frozen||u.fz>G.t){ctx.globalAlpha=.55;ctx.fillStyle='#9be7ff';rr(ctx,x-CW/2+3,y-CH/2+3,CW-6,CH-6,5);ctx.fill();ctx.globalAlpha=1;} } }
    if(mini&&frozen){ctx.globalAlpha=.5;ctx.fillStyle='#9be7ff';ctx.fillRect(48,48,204,204);ctx.globalAlpha=1;} },
  function shots(ctx,b,full){ if(!full) return; for(const f of b.fx){ if(f.t<0) continue;
@@ -1239,9 +1290,9 @@ function drawFx(){
     else { const q=(f.t-.8)/.3,b=way(f,1,0); ctx.strokeStyle=`rgba(255,160,60,${1-q})`;ctx.lineWidth=4;ctx.beginPath();ctx.arc(b[0],b[1],10+q*50,0,PI2);ctx.stroke(); } }
 }
 let cutT=0;
-function cutin(ty,txt){ const el=$('cutin'),g=$('cutG'),src=SKIN[ty]&&SKIN[ty].bodySrc; g.textContent=''; g.classList.toggle('sp',!!src);
+function cutin(ty,txt,col){ const el=$('cutin'),g=$('cutG'),src=SKIN[ty]&&SKIN[ty].bodySrc; g.textContent=''; g.classList.toggle('sp',!!src);
   if(src){const im=new Image();im.src=src;g.appendChild(im);} else g.textContent=T[ty].g;
-  $('cutT').textContent=txt; el.style.setProperty('--c',T[ty].c+'e6'); el.classList.remove('go'); void el.offsetWidth; el.classList.add('go'); clearTimeout(cutT); cutT=setTimeout(()=>el.classList.remove('go'),850); }
+  $('cutT').textContent=txt; el.style.setProperty('--c',(col?'#8a3fd0':T[ty].c)+'e6'); el.classList.remove('go'); void el.offsetWidth; el.classList.add('go'); clearTimeout(cutT); cutT=setTimeout(()=>el.classList.remove('go'),850); }
 function miniFlash(id,ty){ const d=document.querySelector('.mini[data-id="'+id+'"]'); if(!d) return; const g=d.querySelector('.big'),src=SKIN[ty]&&SKIN[ty].miniSrc; g.textContent='';
   if(src){const im=new Image();im.src=src;g.appendChild(im);} else g.textContent=T[ty].g; d.style.setProperty('--fc',T[ty].c); d.classList.remove('fl'); void d.offsetWidth; d.classList.add('fl'); }
 // ===== UI =====
@@ -1275,13 +1326,13 @@ function updateHud(){
   $('waveTxt').textContent='WAVE '+Math.max(1,G.wave); $('timerTxt').textContent=Math.ceil(G.waveT)+'s'; $('goldTxt').textContent=me.gold;
   $('mobTxt').textContent='몹 '+w+'/'+LIMIT; $('mobTxt').style.color=w>=LIMIT*.75?'#ff5252':'#e8ebf3';
   $('drawBtn').disabled=!me.alive||me.gold<DRAW||!emptySlot(me).length;
-  const rr=!!G.opts.quick&&!G.rrUsed&&ME.reroll>0&&me.alive; if($('rrBtn').hidden===rr) $('rrBtn').hidden=!rr; if(rr) $('rrBtn').textContent='리롤 '+ME.reroll;
+  const rr=!!G.opts.quick&&me.alive&&(G.rrUsed||ME.reroll>0); if($('rrBtn').hidden===rr) $('rrBtn').hidden=!rr; if(rr){ $('rrBtn').textContent=G.rrUsed?'리롤 끝':'리롤 '+ME.reroll; $('rrBtn').disabled=!!G.rrUsed; }
   const sk=skillElem(me); $('skillFill').style.width=(me.gauge/30*100)+'%'; $('skillFill').style.background=T[sk].c;
   $('skillTxt').textContent=(me.gauge>=30?'▶ ':'')+SKILL[sk]+' '+Math.floor(me.gauge/30*100)+'%'; $('skillBtn').classList.toggle('ready',me.gauge>=30);
   const t=G.boards[me.target], tg=t&&t.alive&&t.team!==me.team?t.id:-1;
   document.querySelectorAll('.mini').forEach(d=>{ const b=G.boards[+d.dataset.id]; d.classList.toggle('tgt',tg===b.id); d.classList.toggle('dead',!b.alive); if(G.opts.net){ const q=d.querySelector('.nm').firstChild, n=b.name+(b.team===me.team?' (팀)':''); if(q.textContent!==n) q.textContent=n; } d.querySelector('.tag').textContent=tg===b.id?'🎯':''; d.querySelector('.w').textContent=b.alive?weight(b)+'/'+LIMIT:'탈락'; });
   const s=me.sel>=0&&me.slots[me.sel];
-  if(s){const st=stats(s.type,s.lv); $('info').textContent=`${T[s.type].n} Lv${s.lv} · 공격력 ${Math.round(st.dmg)} · 초당 ${st.rate.toFixed(1)}회`;}
+  if(s){const st=stats(s.type,s.lv,s.h); $('info').textContent=`${s.h?'영웅 ':''}${T[s.type].n} Lv${s.lv} · 공격력 ${Math.round(st.dmg)} · 초당 ${st.rate.toFixed(1)}회`;}
   else $('info').textContent=low?'얼었어! 유닛 정지':me.buf.slowAtk>G.t?'저주받음: 공속 -40%':me.buf.dmg>G.t?'팀 버프: 공격력 +30%':G.opts.noStage?'':STAGES[stageOf(G.wave)].n+(me.perk.got.length?' · '+me.perk.got.map(k=>CARDS[k].i).join(''):'');
   if(G.mode==='item'){ const k=me.items.join()+me.shield+me.reflect+me.alive; if(k!==itemKey){ itemKey=k;
     document.querySelectorAll('.itm').forEach((b,i)=>{ const q=ITEMS[me.items[i]]; b.classList.toggle('has',!!q); b.textContent=''; if(q) b.append(el('i','',q.i),el('span','',q.n)); else b.textContent='빈 칸'; b.disabled=!q||!me.alive; });
@@ -1295,6 +1346,7 @@ mainC.addEventListener('pointerdown',ev=>{
   if(me.sel<0){ if(me.slots[i]){ me.sel=i; AU.sfx('select'); } return; }
   if(me.sel===i){me.sel=-1;return;}
   if(me.slots[i]&&merge(me,me.sel,i)){me.sel=-1;return;}
+  if(me.slots[i]&&!me.slots[i].h!==!me.slots[me.sel].h) toast('영웅은 영웅끼리만 합쳐져'); // 아무것도 안 줄고, 새로 누른 유닛만 선택됨
   if(!me.slots[i]){ me.slots[i]=me.slots[me.sel]; me.slots[me.sel]=null; me.sel=-1; AU.sfx('click'); return; }
   me.sel=i; AU.sfx('select');
 });
@@ -1303,18 +1355,34 @@ $('drawBtn').onclick=()=>{ if(live()) draw(G.boards[0]); };
 $('skillBtn').onclick=()=>{ if(live()) useSkill(G.boards[0]); };
 document.querySelectorAll('.itm').forEach((b,i)=>b.onclick=()=>{ if(!live()) return; const me=G.boards[0],k=me.items[i]; hide('pick');
   if(k!=='swap'){ useItem(me,i); return; }
-  const u=me.slots[me.sel]; if(!u||!BASIC.includes(u.type)){ toast('바꿀 기본 유닛을 먼저 눌러줘'); return; }
+  const u=me.slots[me.sel]; if(u&&u.h){ toast('영웅은 원소를 못 바꿔'); return; } if(!u||!BASIC.includes(u.type)){ toast('바꿀 기본 유닛을 먼저 눌러줘'); return; }
   const at=me.sel, id=u.id, box=$('pickSeg'); box.textContent='';
   for(const e of BASIC) if(e!==u.type){ const q=el('button','',T[e].n); q.style.background=T[e].c; q.onclick=()=>{ hide('pick'); const s=me.items.indexOf('swap'); if(live()&&s>=0&&me.slots[at]&&me.slots[at].id===id){ useItem(me,s,{i:at,el:e}); me.sel=-1; } }; box.appendChild(q); }
   show('pick'); });
 $('spdBtn').onclick=()=>{ if(!G) return; if(G.net) return toast('온라인 방에서는 배속을 못 바꿔'); AU.sfx('click'); G.speed=G.speed===1?2:1; $('spdBtn').textContent='x'+G.speed; $('spdBtn').classList.toggle('on',G.speed===2); };
 function setPause(p){ if(!G) return; G.paused=p; $('pauseBtn').textContent=p?'▶':'Ⅱ'; AU.pause(p); }
 $('pauseBtn').onclick=()=>{ if(G&&G.net&&!G.over) return toast('온라인 방에서는 못 멈춰'); if(G&&!G.over) setPause(!G.paused); };
-$('comboBtn').onclick=()=>{ AU.sfx('click'); show('comboOv'); }; $('comboClose').onclick=()=>hide('comboOv');
+$('comboBtn').onclick=()=>{ AU.sfx('click'); drawCombo(G&&G.boards[0].slots.some(u=>u&&u.h)?'h':'n'); show('comboOv'); }; $('comboClose').onclick=()=>hide('comboOv');
 $('probBtn').onclick=$('probBtn2').onclick=()=>{ AU.sfx('click'); show('probOv'); }; $('probClose').onclick=()=>hide('probOv');
 $('againBtn').onclick=()=>{ AU.sfx('click'); const o={...G.opts}; delete o.seed; startGame(o); };
 function toLobby(){ if(NET.on()){ if(G&&G.net&&!G.over) return NET.quit(); ['endOv','setOv','pick'].forEach(hide); show('startOv'); view('Room'); AU.track('lobby'); return; } if(G){ G.over=true; setPause(false); } ['endOv','setOv','pick'].forEach(hide); show('startOv'); if(R){ R.seats.forEach(s=>{if(s&&!s.me)s.ready=false;}); const m=mySeat(); m.ready=m.host; R.go=0; view('Room'); } else view('Home'); AU.track('lobby'); }
 $('lobbyBtn').onclick=toLobby; $('quitBtn').onclick=toLobby;
+// --- 조합표 ---
+function elCard(k,sub){ const d=el('div','el1'), im=SKIN[k]&&SKIN[k].bodySrc; if(im){ const q=new Image(); q.src=im; q.alt=''; d.append(q); } else { const c=el('span','chip',T[k].g); c.style.background=T[k].c; d.append(c); } d.append(el('span','',T[k].n)); if(sub) d.append(el('small','',sub)); return d; }
+function drawCombo(t){ const B=$('cbBody'); B.textContent=''; B.scrollTop=0; for(const b of $('cbTabs').children) b.setAttribute('aria-selected',b.dataset.t===t);
+  const rule=(c,h,x)=>{ const d=el('div','rule '+c); d.append(el('b','',h),x); B.append(d); }, op=()=>el('span','op','+'), ar=()=>el('span','ar','→');
+  if(t==='n'){ rule('','같은 원소 2개 → 레벨 +1','같은 레벨끼리만 합쳐져. 최대 Lv'+MAXLV+'.');
+    for(const k in COMBO){ const [a,b]=k.split('+'), r=COMBO[k], my=T[r].myth, d=el('div','rec'+(my?' my':'')); d.append(elCard(a),op(),elCard(b),ar(),elCard(r,my?'신화 · 상대에게 폭탄':'')); B.append(d); } }
+  if(t==='h'){ rule('h','영웅은 영웅끼리만!','일반 원소와는 안 합쳐져. 뽑을 때마다 '+(HERO.p*100).toFixed(1)+'% 확률로 나와.');
+    const q=h=>{ const d=el('div','el1 '+(h?'q':'q nm')); d.append(el('i','',h?'★':'●'),el('span',h?'bdg':'',h?'영웅':'일반')); return d; }, res=(y,a,b)=>{ const d=el('div','res '+(y?'y':'n'),a); d.append(el('small','',b)); return d; };
+    for(const [h,y,a,b] of [[1,1,'합체 가능','같은 레벨이면 OK'],[0,0,'합체 불가','둘 다 그대로 남아']]){ const d=el('div','rec'+(h?' h':'')); d.append(q(1),op(),q(h),ar(),res(y,a,b)); B.append(d); }
+    rule('','원소가 달라도 합쳐져','일반 조합표에 있는 짝이면 영웅 용암, 영웅 얼음처럼 조합 영웅이 돼. 없는 짝이면 나중에 누른 영웅이 레벨 +1.');
+    rule('','공격력 '+HERO.dmg+'배','같은 원소, 같은 레벨의 일반 유닛과 비교한 값이야. 원소 교체권과 리롤권은 영웅에게 못 써.'); }
+  if(t==='s'){ rule('','스킬은 제일 강한 원소로','내 보드에 레벨 합이 가장 큰 원소의 스킬이 나가.');
+    const S={fire:'전체 연타 + 화상',water:'전체 빙결',earth:'전체 기절 + 밀치기',wind:'공격 속도 2배 + 방해 몹 3 전송',light:'골드 +100 + 팀 공격력 증가',dark:'상대 공격 속도 감소 + 방해 몹 2 전송'};
+    for(const k in S){ const d=el('div','skl'), x=el('div'), im=SKIN[k]&&SKIN[k].bodySrc; if(im){ const q=new Image(); q.src=im; q.alt=''; d.append(q); } x.append(el('b','',T[k].n+' · '+SKILL[k]),S[k]); d.append(x); B.append(d); }
+    rule('','상대에게 보내는 것','15콤보마다 방해 몹 2. 보스를 잡으면 폭탄. 신화가 태어나면 폭탄 + 방해 몹 4.'); } }
+for(const b of $('cbTabs').children) b.onclick=()=>{ AU.sfx('click'); drawCombo(b.dataset.t); };
 // --- 설정 ---
 function syncSet(){ $('bgmVol').value=Math.round(SET.bgm*100); $('sfxVol').value=Math.round(SET.sfx*100); $('muteChk').checked=SET.mute; $('shakeChk').checked=SET.shake; $('lowChk').checked=!!SET.low; $('talkChk').checked=SET.talk; $('muteBtn').textContent=SET.mute?'🔇':'🔊'; }
 function openSet(){ AU.init(); syncSet(); $('quitBtn').hidden=!G||G.over; $('nickEdit').hidden=!ME.nick||!!R||!!(G&&!G.over); $('setNick').textContent=ME.nick?ME.nick+'#'+ME.tag:'닉네임 없음'; show('setOv'); }
@@ -1326,9 +1394,6 @@ syncSet();
 ['pointerdown','pointerup','keydown'].forEach(ev=>addEventListener(ev,()=>{ AU.init(); if(!G||G.over) AU.track('lobby'); },{capture:true}));
 document.addEventListener('visibilitychange',()=>AU.pause(document.hidden||!!(G&&G.paused)));
 (function(){
-  const row=(...c)=>{const r=el('tr');for(const x of c){const d=el('td');d.append(...[].concat(x));r.append(d);}$('comboTable').append(r);return r;}, chip=k=>{const c=el('span','chip',T[k].g);c.style.background=T[k].c;return c;};
-  row('같은 유닛 2개','레벨 +1 (최대 Lv5)'); for(const k in COMBO){const [a,b]=k.split('+'),r=COMBO[k];row([chip(a),' + ',chip(b)],[chip(r),' '+T[r].n+(T[r].myth?' (신화, 상대에게 폭탄)':'')]);}
-  for(const s of ['스킬은 내 보드에서 제일 강한 원소로 정해져. 불: 전체 연타·화상 / 물: 전체 빙결 / 땅: 기절·밀치기 / 바람: 공속 2배+몹 3 전송 / 빛: 골드 +100·팀 공격력 / 어둠: 상대 공속 저하+몹 2 전송','전송: 15콤보마다 방해 몹 2, 보스 처치 폭탄, 신화 탄생 폭탄+몹 4']) row(s).firstChild.colSpan=2;
   const pt=$('probTable'), h=el('tr'); for(const x of ['아이템','여유','보통','위기']) h.append(el('th','',x)); pt.append(h);
   for(const k in ITEMS){ const r=el('tr'), n=el('td'); n.append(el('b','',ITEMS[k].i+' '+ITEMS[k].n),el('br'),el('small','',ITEMS[k].d)); r.append(n); for(const t of ['ease','normal','crisis']) r.append(el('td','',ODDS[t][k]+'%')); pt.append(r); }
   $('probNote').textContent=`위기: 몹 ${CRISIS_W} 이상이거나 몹이 많은 쪽 1/3 (10마리 이상). 여유: 몹이 적은 쪽 1/3. 아이템은 판 안에서만 얻고 돈으로 팔지 않아.`;
@@ -1420,7 +1485,7 @@ $('nickEdit').onclick=()=>{ hide('setOv'); askNick(); };
 // 각자 자기 보드를 계산해서 약 1초마다 요약을 올리고, 봇 보드는 방장이 계산한다. 끊긴 사람 자리는 방장이 봇으로 이어받는다.
 const FIREBASE={databaseURL:'https://elem6-room-test-default-rtdb.asia-southeast1.firebasedatabase.app'};
 const NET=(()=>{
-  const AB='ABCDEFGHJKMNPQRSTUVWXYZ23456789', SV={'.sv':'timestamp'}, STALE=12000, SNAP=1200, HB=4000, VER=1;
+  const AB='ABCDEFGHJKMNPQRSTUVWXYZ23456789', SV={'.sv':'timestamp'}, STALE=12000, SNAP=1200, HB=4000, VER=2;
   const TY=Object.keys(T), EK=['n','n:gob','n:golem','n:split','n:mini','mob','bomb','boss'], KINDS=['mob','bomb','freeze','dmg','slow'];
   const rs=(n,a)=>Array.from({length:n},()=>a[rint(a.length)]).join('');
   const num=(v,lo,hi,d)=>typeof v==='number'&&isFinite(v)?Math.max(lo,Math.min(hi,v)):d, obj=v=>v&&typeof v==='object'?v:{};
@@ -1450,7 +1515,7 @@ const NET=(()=>{
   const b36=(v,n)=>Math.max(0,Math.floor(v)).toString(36).padStart(n,'0').slice(-n);
   function pack(b){ const o={i:gid,t:+G.t.toFixed(1),a:b.alive?1:0,g:b.gold,k:b.kills,n:b.sent};
     if(!b.alive){ o.d=+b.dieAt.toFixed(2); return o; }
-    o.u=b.slots.map(u=>u?String.fromCharCode(97+TY.indexOf(u.type))+u.lv:'..').join('');
+    o.u=b.slots.map(u=>u?String.fromCharCode((u.h?65:97)+TY.indexOf(u.type))+u.lv:'..').join('');
     o.m=b.enemies.filter(e=>!e.dead).slice(0,90).map(e=>b36(Math.max(0,EK.indexOf(e.kind+(e.sub?':'+e.sub:''))),1)+b36(((e.s%PER)+PER)%PER,2)+b36(Math.ceil(Math.max(0,e.hp)/e.max*35),1)+b36(Math.min(35,Math.max(0,G.wave-e.wv)),1)).join('');
     o.w=G.wave; o.q=b.queue.slice(0,40).map(k=>Math.max(0,EK.indexOf(k))).join('');
     const p=b.perk; o.x=JSON.stringify({p:[p.dmg,p.rate,p.rng,p.gold,p.boss].map(v=>+v.toFixed(3)),c:p.got,i:b.items,s:[+b.shield,+b.reflect],z:[b.gauge,b.drops,b.offN,b.owed+(b.offer?1:0)]}); return o; }
@@ -1459,7 +1524,7 @@ const NET=(()=>{
     b.gold=Math.floor(num(o.g,0,1e6,0)); b.kills=Math.floor(num(o.k,0,1e6,0)); b.sent=Math.floor(num(o.n,0,1e6,0));
     if(!a){ if(b.alive){ b.alive=false; b.dieAt=num(o.d,0,1e6,G.t); b.enemies=[]; b.queue=[]; b.born=[]; b.offer=null; b.owed=0; emit(b,'dead'); } return; }
     if(!b.alive) return;
-    if(typeof o.u==='string') for(let i=0;i<NSLOT;i++){ const ty=TY[o.u.charCodeAt(i*2)-97], lv=+o.u[i*2+1], u=b.slots[i]; if(!ty||!(lv>=1&&lv<=MAXLV)) b.slots[i]=null; else if(!u||u.type!==ty||u.lv!==lv) b.slots[i]={type:ty,lv,cd:.3,id:uid++,pop:1}; }
+    if(typeof o.u==='string') for(let i=0;i<NSLOT;i++){ const cc=o.u.charCodeAt(i*2), h=cc>=65&&cc<91, ty=TY[cc-(h?65:97)], lv=+o.u[i*2+1], u=b.slots[i]; if(!ty||!(lv>=1&&lv<=MAXLV)) b.slots[i]=null; else if(!u||u.type!==ty||u.lv!==lv||!u.h!==!h){ b.slots[i]={type:ty,lv,cd:.3,id:uid++,pop:1}; if(h) b.slots[i].h=1; } }
     const w=Math.floor(num(o.w,0,999,G.wave)), age=Math.max(0,Math.min(3,G.t-num(o.t,0,1e6,G.t))), tmp={enemies:[]};
     if(typeof o.m==='string') for(let i=0;i+5<=o.m.length&&i<450;i+=5){ const k=EK[parseInt(o.m[i],36)], s=parseInt(o.m.substr(i+1,2),36), hp=parseInt(o.m[i+3],36), dw=parseInt(o.m[i+4],36); if(!k||!(s>=0)||!(hp>=0)||!(dw>=0)) continue;
       addEnemy(tmp,k,Math.max(1,w-dw),s); const e=tmp.enemies[tmp.enemies.length-1]; e.s+=e.sp*age; e.hp=e.max*Math.max(1,hp)/35; if(hp<30) e.sh=0; }
@@ -1592,20 +1657,26 @@ function grant(k){ if(!has(k)) ME.own.push(k); saveMe(); }
 function buy(k,name,desc){ $('buyT').textContent=name; $('buyD').textContent=desc; show('buyOv');
   $('buyOk').onclick=()=>{ if(!STORE.own.includes(k)) STORE.own.push(k); keep('elem6_store_mock',STORE); grant(k); hide('buyOv'); toast('샀어!'); AU.sfx('item'); drawShop(); }; }
 $('buyNo').onclick=()=>hide('buyOv');
-function drawShop(){ day(); drawMe(); $('shopShard').textContent='내 별조각 ✦ '+ME.shard; const L=$('shopList'); L.textContent='';
-  const sec=t=>L.append(el('h2','sec',t)), card=(n,d,b,on,pic)=>{ const c=el('div','shopc'),m=el('div'),q=el('button','btn',b); if(pic) c.append(pic); m.append(el('b','',n),d); q.disabled=!on; q.onclick=on||null; c.append(m,q); L.append(c); };
-  sec('광고 제거'); card('영구 광고 제거','한 번 사면 끝. 광고 없이 보상을 바로 받아. 구글 플레이 계정에 남아서 새 폰에서도 복원돼.',has('noads')?'구매함':'5,900원',has('noads')?0:()=>buy('noads','영구 광고 제거 5,900원','한 번만 내면 돼. 2배 보상과 리롤권을 광고 없이 받아. 하루 횟수는 똑같아.'));
-  sec('무료로 받기'); const full=ME.reroll>=CAP.hold, left=CAP.adR-ME.adR;
-  card(`리롤권 (${ME.reroll}/${CAP.hold}장)`,`Lv1 기본 유닛 1개를 다른 원소로 바꿔. 빠른 시작에서만 한 판에 1장. 오늘 ${left}번 남음.`,full?'가득 참':left<=0?'내일 또':has('noads')?'바로 받기':'광고 보기',full||left<=0?0:()=>playAd('끝까지 보면 리롤권 1장을 받아.',()=>{ ME.adR++; ME.reroll++; saveMe(); AU.sfx('item'); drawShop(); }));
-  sec('전장 테마 (능력치 차이 없음)');
+function buyReroll(){ if(ME.reroll>=CAP.hold||ME.shard<PRICE.reroll) return false; ME.shard-=PRICE.reroll; ME.reroll++; saveMe(); AU.sfx('item'); toast('리롤권 1장 받았어'); drawShop(); return true; }
+function drawShop(){ day(); drawMe(); $('shopShard').textContent='✦ '+ME.shard; const L=$('shopList'); L.textContent='';
+  const sec=t=>L.append(el('h2','sec',t)), card=(n,d,bs,pic)=>{ const c=el('div','shopc'),m=el('div'),w=el('div','two'); if(pic) c.append(pic); m.append(el('b','',n),d); for(const [t,on] of bs){ const q=el('button','btn',t); q.disabled=!on; q.onclick=on||null; w.append(q); } c.append(m,w); L.append(c); };
+  sec('한 판용 소모품'); const full=ME.reroll>=CAP.hold, left=CAP.adR-ME.adR;
+  card(`리롤권 (${ME.reroll}/${CAP.hold}장)`,'Lv1 기본 유닛 1개를 다른 원소로 바꿔. 빠른 시작에서 한 판에 1번만 쓸 수 있어.',full?[['가득 참',0]]:[
+    ['✦ '+PRICE.reroll,ME.shard>=PRICE.reroll?buyReroll:0],
+    [left<=0?'내일 또':(has('noads')?'바로 받기 ':'광고 보기 ')+left,left<=0?0:()=>playAd('끝까지 보면 리롤권 1장을 받아.',()=>{ if(ME.reroll>=CAP.hold||ME.adR>=CAP.adR) return drawShop(); ME.adR++; ME.reroll++; saveMe(); AU.sfx('item'); drawShop(); })]]);
+  sec('외형 수집 '+LOOKS.filter(x=>has('look_'+x.id)).length+'/'+LOOKS.length); const g=el('div','looks');
+  for(const x of LOOKS){ const d=el('div','look'), im=x.el&&SKIN[x.el]&&SKIN[x.el].miniSrc; if(im){ const q=new Image(); q.src=im; q.alt=''; d.append(q); } else d.append(el('i','',x.i||T[x.el].g)); d.append(x.n,el('small','','준비 중')); g.append(d); } L.append(g);
+  sec('전장 테마');
   for(const k in THEMES){ const t=THEMES[k], own=k==='base'||has('theme_'+k), on=ME.theme===k, pic=document.createElement('canvas'); pic.width=pic.height=104; if(BGC.src) pic.getContext('2d').drawImage(bakeBoard(BGC.src,k),0,0,104,104);
-    const id='theme_'+k; card(t.n,own?'가지고 있어.':t.shard?`별조각 ${t.shard}개로 교환.`:'단품 구매. 가격은 아직 안 정했어.',on?'사용 중':own?'쓰기':t.shard?'✦ '+t.shard:'가격 미정',
-      on?0:own?()=>setTheme(k):t.shard?(ME.shard>=t.shard?()=>{ ME.shard-=t.shard; grant(id); setTheme(k); }:0):()=>buy(id,t.n+' 테마','전장 색만 바뀌고 능력치는 그대로야. 가격은 형이 정하면 넣을게.'),pic); }
-  sec('준비 중'); card('정령 스킨 (동물, 도깨비)','고른 스킨을 그대로 받는 단품. 그림이 나오면 열려.','준비 중'); card('스킬 이펙트 · 말풍선 · 이모티콘','능력치 차이 없는 꾸미기 단품.','준비 중'); card('월간 패스 4,900원','사람이 모이면 열 예정.','예정'); }
+    const id='theme_'+k; card(t.n,own?'가지고 있어.':t.shard?`별조각 ${t.shard}개로 교환.`:'단품 구매. 가격은 아직 안 정했어.',[[on?'사용 중':own?'쓰기':t.shard?'✦ '+t.shard:'가격 미정',
+      on?0:own?()=>setTheme(k):t.shard?(ME.shard>=t.shard?()=>{ ME.shard-=t.shard; grant(id); setTheme(k); }:0):()=>buy(id,t.n+' 테마','전장 색만 바뀌고 능력치는 그대로야. 가격은 형이 정하면 넣을게.')]],pic); }
+  const f=el('div','rule ok'); f.style.marginTop='12px'; f.append(el('b','','누구나 똑같이 싸워'),'공격력이나 능력치를 영구히 올려 주는 상품은 없어.'); L.append(f);
+  sec('광고 제거'); card('영구 광고 제거','한 번 사면 끝. 광고 없이 보상을 바로 받아. 구글 플레이 계정에 남아서 새 폰에서도 복원돼.',[[has('noads')?'구매함':'5,900원',has('noads')?0:()=>buy('noads','영구 광고 제거 5,900원','한 번만 내면 돼. 2배 보상과 리롤권을 광고 없이 받아. 하루 횟수는 똑같아.')]]);
+  sec('준비 중'); card('월간 패스 4,900원','사람이 모이면 열 예정.',[['예정',0]]); }
 $('shopBtn').onclick=()=>{ AU.sfx('click'); drawShop(); show('shopOv'); }; $('shopClose').onclick=()=>{ hide('shopOv'); drawMe(); };
 $('restoreBtn').onclick=()=>{ const n=STORE.own.filter(k=>!has(k)); n.forEach(grant); toast(n.length?`구매 ${n.length}개 복원했어`:STORE.own.length?'이미 다 복원돼 있어':'복원할 구매가 없어'); };
 $('wipeBtn').onclick=()=>{ const t=ME.theme; ME.own=ME.own.filter(k=>!STORE.own.includes(k)); if(t!=='base'&&!has('theme_'+t)) setTheme('base'); saveMe(); toast('이 기기의 구매 표시를 지웠어'); };
-$('rrBtn').onclick=()=>{ if(!live()||!G.opts.quick||G.rrUsed||ME.reroll<1) return; const b=G.boards[0],u=b.slots[b.sel]; if(!u||u.lv!==1||!BASIC.includes(u.type)){ toast('Lv1 기본 유닛을 먼저 눌러줘'); return; }
+$('rrBtn').onclick=()=>{ if(!live()||!G.opts.quick||G.rrUsed||ME.reroll<1) return; const b=G.boards[0],u=b.slots[b.sel]; if(u&&u.h){ toast('영웅은 원소를 못 바꿔'); return; } if(!u||u.lv!==1||!BASIC.includes(u.type)){ toast('Lv1 기본 유닛을 먼저 눌러줘'); return; }
   const i=b.sel; u.type=rnd(BASIC.filter(t=>t!==u.type)); G.rrUsed=true; ME.reroll--; saveMe(); b.sel=-1; emit(b,'use',{k:'swap',i}); };
 
 // ===== 루프 =====
@@ -1622,7 +1693,7 @@ function frame(now){
   requestAnimationFrame(frame);
 }
 addEventListener('resize',layout); layout(); if(ME.nick&&!nickErr(ME.nick)&&/^\d{4}$/.test(ME.tag)) view('Home'); else askNick(); requestAnimationFrame(frame);
-window.__game={NET,FIREBASE,DG,danger,STAGES,FOES,FOEA,FOE_DRAW,setFoe,setStageArt,setStage,STB,waveList,stageOf,pickCard,offerCards,CARDS,addEnemy,drawBoard,damage,ME,STORE,THEMES,CAP,nickErr,say,LINES,TALK,TK,talkSpot,layout,get:()=>G,room:()=>R,step,startGame,draw,merge,useSkill,useItem,dropItem,tierOf,rollItem,ODDS,V,SKIN,AU,SET,badName,lobbyTick,add,viewStep,setArt,BGC,BGL,p95,inPath,inSlot,ART}; // 테스트용
+window.__game={HERO,PRICE,LOOKS,stats,mergeResult,drawCombo,drawShop,buyReroll,NET,FIREBASE,DG,danger,STAGES,FOES,FOEA,FOE_DRAW,setFoe,setStageArt,setStage,STB,waveList,stageOf,pickCard,offerCards,CARDS,addEnemy,drawBoard,damage,ME,STORE,THEMES,CAP,nickErr,say,LINES,TALK,TK,talkSpot,layout,get:()=>G,room:()=>R,step,startGame,draw,merge,useSkill,useItem,dropItem,tierOf,rollItem,ODDS,V,SKIN,AU,SET,badName,lobbyTick,add,viewStep,setArt,BGC,BGL,p95,inPath,inSlot,ART}; // 테스트용
 </script>
 </body>
 </html>
